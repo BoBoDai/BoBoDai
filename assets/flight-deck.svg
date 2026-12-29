@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 566" role="img" aria-labelledby="title description">
   <title id="title">BoBoDai · Mission Control</title>
-  <desc id="description">Public GitHub activity for BoBoDai. All-time merged pull requests: 109. Default-branch commits in the last 28 complete UTC days: 9 across 5 active days. Languages by bytes in own public repositories, excluding HTML: Rust: 59.3%, TypeScript: 20.8%, JavaScript: 9.8%, CSS: 6.4%, Python: 2.8%, Shell: 0.9%.</desc>
+  <desc id="description">Public GitHub activity for BoBoDai. All-time merged pull requests: 109. Default-branch commits in the last 28 complete UTC days: 9 across 5 active days. Languages by bytes in own public repositories, excluding HTML: Rust: 53.3%, TypeScript: 32.2%, JavaScript: 7.0%, CSS: 4.6%, Python: 2.0%, Shell: 0.8%, Ruby: &lt;0.1%.</desc>
   <style>
     text { font-family: ui-monospace, Menlo, Consolas, monospace; }
     .label { fill: #4d5753; font-size: 13px; letter-spacing: 1px; }
@@ -152,19 +152,21 @@
     <text x="852" y="415" class="label" text-anchor="end">OWN PUBLIC REPOS · BYTES · EXCLUDES HTML</text>
     <rect x="48" y="431" width="804" height="20" rx="4" fill="#d9d2c1"/>
     <g clip-path="url(#language-rail)">
-      <g><title>Rust: 59.3%</title><rect x="48.00" y="431" width="477.09" height="20" fill="#b15b41"/></g>
-      <g><title>TypeScript: 20.8%</title><rect x="525.09" y="431" width="167.48" height="20" fill="#486b80"/></g>
-      <g><title>JavaScript: 9.8%</title><rect x="692.57" y="431" width="78.86" height="20" fill="#b9914d"/></g>
-      <g><title>CSS: 6.4%</title><rect x="771.42" y="431" width="51.15" height="20" fill="#806383"/></g>
-      <g><title>Python: 2.8%</title><rect x="822.57" y="431" width="22.24" height="20" fill="#53868c"/></g>
-      <g><title>Shell: 0.9%</title><rect x="844.81" y="431" width="7.19" height="20" fill="#6d7e52"/></g>
+      <g><title>Rust: 53.3%</title><rect x="48.00" y="431" width="428.67" height="20" fill="#b15b41"/></g>
+      <g><title>TypeScript: 32.2%</title><rect x="476.67" y="431" width="259.18" height="20" fill="#486b80"/></g>
+      <g><title>JavaScript: 7.0%</title><rect x="735.85" y="431" width="56.34" height="20" fill="#b9914d"/></g>
+      <g><title>CSS: 4.6%</title><rect x="792.19" y="431" width="37.37" height="20" fill="#806383"/></g>
+      <g><title>Python: 2.0%</title><rect x="829.55" y="431" width="15.89" height="20" fill="#53868c"/></g>
+      <g><title>Shell: 0.8%</title><rect x="845.44" y="431" width="6.08" height="20" fill="#6d7e52"/></g>
+      <g><title>Ruby: &lt;0.1%</title><rect x="851.52" y="431" width="0.48" height="20" fill="#827b72"/></g>
     </g>
-    <g><title>Rust: 59.3%</title><rect x="48" y="466" width="9" height="9" rx="1.4" fill="#b15b41"/><text x="62" y="475" class="label" style="font-size:12px;letter-spacing:0">Rust</text><text x="62" y="494" class="metric" font-size="15">59.3%</text></g>
-    <g><title>TypeScript: 20.8%</title><rect x="182" y="466" width="9" height="9" rx="1.4" fill="#486b80"/><text x="196" y="475" class="label" style="font-size:12px;letter-spacing:0">TypeScript</text><text x="196" y="494" class="metric" font-size="15">20.8%</text></g>
-    <g><title>JavaScript: 9.8%</title><rect x="316" y="466" width="9" height="9" rx="1.4" fill="#b9914d"/><text x="330" y="475" class="label" style="font-size:12px;letter-spacing:0">JavaScript</text><text x="330" y="494" class="metric" font-size="15">9.8%</text></g>
-    <g><title>CSS: 6.4%</title><rect x="450" y="466" width="9" height="9" rx="1.4" fill="#806383"/><text x="464" y="475" class="label" style="font-size:12px;letter-spacing:0">CSS</text><text x="464" y="494" class="metric" font-size="15">6.4%</text></g>
-    <g><title>Python: 2.8%</title><rect x="584" y="466" width="9" height="9" rx="1.4" fill="#53868c"/><text x="598" y="475" class="label" style="font-size:12px;letter-spacing:0">Python</text><text x="598" y="494" class="metric" font-size="15">2.8%</text></g>
-    <g><title>Shell: 0.9%</title><rect x="718" y="466" width="9" height="9" rx="1.4" fill="#6d7e52"/><text x="732" y="475" class="label" style="font-size:12px;letter-spacing:0">Shell</text><text x="732" y="494" class="metric" font-size="15">0.9%</text></g>
+    <g><title>Rust: 53.3%</title><rect x="48" y="466" width="9" height="9" rx="1.4" fill="#b15b41"/><text x="62" y="475" class="label" style="font-size:12px;letter-spacing:0">Rust</text><text x="62" y="494" class="metric" font-size="15">53.3%</text></g>
+    <g><title>TypeScript: 32.2%</title><rect x="163" y="466" width="9" height="9" rx="1.4" fill="#486b80"/><text x="177" y="475" class="label" style="font-size:12px;letter-spacing:0">TypeScript</text><text x="177" y="494" class="metric" font-size="15">32.2%</text></g>
+    <g><title>JavaScript: 7.0%</title><rect x="278" y="466" width="9" height="9" rx="1.4" fill="#b9914d"/><text x="292" y="475" class="label" style="font-size:12px;letter-spacing:0">JavaScript</text><text x="292" y="494" class="metric" font-size="15">7.0%</text></g>
+    <g><title>CSS: 4.6%</title><rect x="393" y="466" width="9" height="9" rx="1.4" fill="#806383"/><text x="407" y="475" class="label" style="font-size:12px;letter-spacing:0">CSS</text><text x="407" y="494" class="metric" font-size="15">4.6%</text></g>
+    <g><title>Python: 2.0%</title><rect x="507" y="466" width="9" height="9" rx="1.4" fill="#53868c"/><text x="521" y="475" class="label" style="font-size:12px;letter-spacing:0">Python</text><text x="521" y="494" class="metric" font-size="15">2.0%</text></g>
+    <g><title>Shell: 0.8%</title><rect x="622" y="466" width="9" height="9" rx="1.4" fill="#6d7e52"/><text x="636" y="475" class="label" style="font-size:12px;letter-spacing:0">Shell</text><text x="636" y="494" class="metric" font-size="15">0.8%</text></g>
+    <g><title>Ruby: &lt;0.1%</title><rect x="737" y="466" width="9" height="9" rx="1.4" fill="#827b72"/><text x="751" y="475" class="label" style="font-size:12px;letter-spacing:0">Ruby</text><text x="751" y="494" class="metric" font-size="15">&lt;0.1%</text></g>
 
     <circle cx="33" cy="541" r="3.3" fill="#6c8075"/>
     <text x="46" y="546" class="label">PUBLIC DATA / DEFAULT-BRANCH COMMITS</text>
